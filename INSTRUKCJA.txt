@@ -1,0 +1,19 @@
+SLEEPCYCLE - INSTALACJA NA IPHONE 17 (PWA)
+
+1. Na Windows rozpakuj ten ZIP.
+2. Wejdz na https://github.com i zaloguj sie (lub zaloz darmowe konto).
+3. Utworz nowe publiczne repozytorium, np. sleepcycle.
+4. W repozytorium wybierz Add file > Upload files. Przeslij wszystkie 5 plikow z rozpakowanego folderu (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png). Zatwierdz Commit changes.
+5. Settings > Pages > Build and deployment > Deploy from a branch. Branch: main, folder: /(root). Kliknij Save.
+6. Po opublikowaniu w Settings > Pages pojawi sie adres strony HTTPS. Otworz go w Safari na iPhonie. (Publikacja moze potrwac kilka minut.)
+7. W Safari wybierz Udostepnij > Dodaj do ekranu poczatkowego. Jesli widzisz opcje Otworz jako aplikacje internetowa, wlacz ja. Wybierz Dodaj.
+8. Uruchom SleepCycle z ikony na ekranie poczatkowym, wlacz cykl i dotknij czarnego ekranu, aby zobaczyc status. Przytrzymaj 3 sekundy, aby otworzyc zakonczenie cyklu.
+
+UWAGI
+- Repozytorium publiczne oznacza, ze kod aplikacji jest publiczny. Aplikacja nie przechowuje danych osobowych.
+- To nie jest prawdziwy ekran blokady. Przycisk boczny lub automatyczna blokada iOS wyswietli standardowy zegar.
+- Aplikacja probuje uzyc Screen Wake Lock API, ale system moze zwolnic blokade, np. po przejsciu w tlo. Wersja PWA nie gwarantuje dzialania cala noc.
+- Ekran jest czarny, ale pozostaje wlaczony, co zuzywa baterie. Przetestuj przed uzyciem w nocy.
+- Nie polegaj na tej aplikacji jako na budziku.
+- Przed nocnym testem mozesz w Ustawienia > Ekran i jasnosc > Autoblokada wybrac Nigdy (jesli dostepne), ale pamietaj o przywroceniu ustawienia rano.
+- Po pierwszym zaladowaniu PWA ma pamiec podreczna do pracy offline.
